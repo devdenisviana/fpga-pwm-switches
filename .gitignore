@@ -1,0 +1,14 @@
+db/
+incremental_db/
+simulation/
+timing/
+output_files/*
+!output_files/*.sof
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.qws
+*.bak
